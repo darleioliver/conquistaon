@@ -3,15 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Política de Privacidade — Conquista ON</title>
-  <meta name="description" content="Política de Privacidade do aplicativo Conquista ON em conformidade com a LGPD e as diretrizes do Google Play." />
+  <title>Exclusão de Conta e Dados — Conquista ON</title>
+  <meta name="description" content="Solicite a exclusão definitiva da sua conta e dados pessoais associados no aplicativo Conquista ON." />
   <style>
     :root {
       --navy: #0F1D32;
-      --navy-border: #1E3250;
       --orange: #EA580C;
       --orange-dark: #C2410C;
       --orange-soft: #FFF7F2;
+      --green: #15803D;
+      --green-dark: #166534;
+      --red-soft: #FEF2F2;
+      --red-border: #FECACA;
       --canvas: #EAF0F6;
       --card: #FFFFFF;
       --border: #CBD5E1;
@@ -131,12 +134,12 @@
       margin-bottom: 0;
     }
 
-    ul {
-      margin: 8px 0 12px 20px;
+    ul, ol {
+      margin: 8px 0 12px 22px;
     }
 
     li {
-      margin-bottom: 6px;
+      margin-bottom: 7px;
       font-size: 0.96rem;
     }
 
@@ -151,29 +154,104 @@
       gap: 8px 20px;
     }
 
-    .highlight-box {
+    .warning-box {
+      background-color: var(--red-soft);
+      border: 1px solid var(--red-border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-top: 10px;
+      font-size: 0.94rem;
+    }
+
+    .form-box {
       background-color: var(--orange-soft);
       border: 1px solid rgba(234, 88, 12, 0.35);
       border-radius: 14px;
-      padding: 18px;
+      padding: 20px;
+      margin-top: 8px;
     }
 
-    .contact-list {
-      list-style: none;
-      margin: 10px 0 0 0;
-    }
-
-    .contact-list li {
+    label {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--text);
       margin-bottom: 6px;
+      margin-top: 12px;
     }
 
-    a {
+    label:first-of-type {
+      margin-top: 0;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 11px 13px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      color: var(--text);
+      background-color: #FFFFFF;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--orange);
+      box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.14);
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 18px;
+      border-radius: 12px;
+      border: none;
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      transition: opacity 0.15s ease;
+    }
+
+    .btn:hover {
+      opacity: 0.92;
+    }
+
+    .btn-whatsapp {
+      background-color: var(--green);
+      color: #FFFFFF;
+      flex: 1 1 220px;
+    }
+
+    .btn-secondary {
+      background-color: var(--navy);
+      color: #FFFFFF;
+      flex: 1 1 200px;
+    }
+
+    .helper {
+      margin-top: 10px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    a.link {
       color: var(--orange-dark);
       font-weight: 600;
       text-decoration: none;
     }
 
-    a:hover {
+    a.link:hover {
       text-decoration: underline;
     }
 
@@ -200,165 +278,174 @@
       <div class="brand">
         Conquista <span class="brand-badge">ON</span>
       </div>
-      <div class="header-tag">Transparência e LGPD</div>
+      <div class="header-tag">Exclusão de Conta e Dados</div>
     </div>
   </header>
 
   <main>
     <section class="card hero-card">
-      <div class="eyebrow">Documento Oficial</div>
-      <h1>Política de Privacidade</h1>
+      <div class="eyebrow">Direitos do Usuário — LGPD &amp; Google Play</div>
+      <h1>Solicitação de Exclusão de Conta</h1>
       <p>
-        Esta Política de Privacidade descreve como o aplicativo <strong>Conquista ON</strong>
-        (pacote <code>app.conquistaon.com</code>), plataforma de curadoria de notícias e utilidade pública
-        voltada para Vitória da Conquista e região, coleta, utiliza, armazena e protege as informações
-        dos usuários, em conformidade com a Lei Geral de Proteção de Dados Pessoais
-        (<strong>LGPD — Lei nº 13.709/2018</strong>) e as Políticas do Programa para Desenvolvedores do Google Play.
+        Esta página explica como solicitar a exclusão definitiva da sua conta e dos dados associados ao aplicativo
+        <strong>Conquista ON</strong> (pacote <code>app.conquistaon.com</code>). Você pode fazer a solicitação mesmo
+        que já tenha desinstalado o aplicativo do seu aparelho.
       </p>
       <div class="meta">
         <span><strong>Aplicativo:</strong> Conquista ON</span>
-        <span><strong>Última atualização:</strong> Dezembro de 2026</span>
+        <span><strong>Prazo de atendimento:</strong> Até 15 dias</span>
+        <span><strong>Atendimento:</strong> (77) 99833-4733</span>
       </div>
     </section>
 
     <section class="card">
-      <h2>1. Navegação livre sem cadastro obrigatório</h2>
+      <h2>1. Como solicitar a exclusão da sua conta</h2>
       <p>
-        O acesso às principais funcionalidades do Conquista ON é livre e não exige cadastro ou envio de dados pessoais.
-        Sem fazer login, você pode:
+        Como o login no Conquista ON é realizado de forma opcional com sua conta Google, basta seguir os passos abaixo:
       </p>
-      <ul>
-        <li>Ler notícias e conteúdos curados por editorias;</li>
-        <li>Consultar horários e itinerários de ônibus urbanos (inclusive em modo offline);</li>
-        <li>Consultar preços de combustíveis com base na pesquisa semanal da ANP e usar a calculadora de economia;</li>
-        <li>Acompanhar a previsão do tempo, vagas de emprego e telefones úteis.</li>
-      </ul>
-    </section>
+      <ol>
+        <li>Preencha o formulário abaixo informando o <strong>e-mail da conta Google</strong> utilizada no aplicativo;</li>
+        <li>Escolha se deseja excluir a <strong>conta completa e todos os dados vinculados</strong> ou apenas dados específicos;</li>
+        <li>Clique no botão de envio para encaminhar a solicitação diretamente ao nosso canal oficial de atendimento;</li>
+        <li>Nossa equipe validará a titularidade da conta e confirmará a remoção definitiva em até <strong>15 dias corridos</strong>.</li>
+      </ol>
 
-    <section class="card">
-      <h2>2. Dados coletados no login opcional com Google</h2>
-      <p>
-        O login com conta Google é totalmente opcional e utilizado somente quando o usuário escolhe utilizar recursos
-        que exigem identificação, como:
-      </p>
-      <ul>
-        <li>Salvar matérias na lista de favoritos;</li>
-        <li>Reagir às notícias com emoji;</li>
-        <li>Enviar sugestões de pauta ou registrar denúncias de revisão de conteúdo.</li>
-      </ul>
-      <p>
-        Quando você opta por entrar com o Google (por meio do Firebase Authentication), recebemos apenas as informações
-        básicas autorizadas pela sua conta: <strong>nome de exibição</strong>, <strong>endereço de e-mail</strong> e
-        <strong>identificador único de usuário (UID)</strong>, utilizados exclusivamente para autenticar e associar suas
-        ações com segurança no aplicativo.
-      </p>
-    </section>
+      <div class="form-box">
+        <form id="deleteForm">
+          <label for="userEmail">E-mail da conta Google usada no Conquista ON *</label>
+          <input
+            type="email"
+            id="userEmail"
+            name="userEmail"
+            placeholder="exemplo@gmail.com"
+            required
+          />
 
-    <section class="card">
-      <h2>3. Dados fornecidos voluntariamente pelo usuário</h2>
-      <p>
-        Caso utilize os formulários de <strong>Envie sua Pauta</strong> ou <strong>Denunciar notícia</strong>, o
-        aplicativo armazena as informações enviadas voluntariamente por você (como título, descrição, bairro ou categoria)
-        para análise e apuração pela equipe do Conquista ON.
-      </p>
-    </section>
+          <label for="deleteType">Tipo de solicitação *</label>
+          <select id="deleteType" name="deleteType">
+            <option value="Exclusão completa da conta e de todos os dados associados">
+              Excluir minha conta completa e todos os dados associados
+            </option>
+            <option value="Exclusão apenas de dados (favoritos, reações, pautas ou denúncias) mantendo a conta">
+              Excluir apenas dados específicos (favoritos, reações, pautas ou denúncias)
+            </option>
+          </select>
 
-    <section class="card">
-      <h2>4. Notificações Push e preferências locais</h2>
-      <p>
-        Utilizamos o <strong>Firebase Cloud Messaging (FCM)</strong> para enviar alertas de notícias apenas quando você
-        concede permissão de notificações no dispositivo. Suas preferências de categorias de alerta, linhas de ônibus
-        favoritas e caches locais (para leitura offline de horários de ônibus e preços de combustíveis) ficam armazenados
-        localmente no seu aparelho e podem ser alterados ou removidos a qualquer momento.
-      </p>
-    </section>
+          <label for="notes">Observações (opcional)</label>
+          <textarea
+            id="notes"
+            name="notes"
+            rows="3"
+            placeholder="Se desejar, informe detalhes adicionais sobre a sua solicitação."
+          ></textarea>
 
-    <section class="card">
-      <h2>5. Métricas de uso (Google Analytics for Firebase)</h2>
-      <p>
-        O aplicativo utiliza o <strong>Google Analytics for Firebase</strong> para coletar dados agregados e estatísticos
-        de navegação (como telas acessadas, interações gerais com funcionalidades, versão do aplicativo e modelo do
-        aparelho), com o objetivo de melhorar a estabilidade, o desempenho e a experiência de uso. Não utilizamos o
-        Analytics para coletar dados pessoais sensíveis nem textos privados digitados pelos usuários.
-      </p>
-    </section>
-
-    <section class="card">
-      <h2>6. Localização, clima e serviços de terceiros</h2>
-      <p>
-        O Conquista ON <strong>não solicita nem coleta dados de localização GPS</strong> do seu dispositivo.
-      </p>
-      <ul>
-        <li>
-          <strong>Previsão do tempo:</strong> utiliza coordenadas geográficas fixas do município de Vitória da Conquista
-          (BA) por meio da API pública Open-Meteo.
-        </li>
-        <li>
-          <strong>Rotas no mapa:</strong> ao tocar em "Como chegar" na seção de Combustíveis, o aplicativo apenas abre o
-          Google Maps com o endereço do estabelecimento selecionado, sujeito às políticas do próprio Google.
-        </li>
-        <li>
-          <strong>Links externos:</strong> matérias e serviços podem conter links para fontes jornalísticas originais,
-          órgãos oficiais, telefone ou WhatsApp. Ao sair do aplicativo, aplicam-se as políticas de privacidade dos
-          respectivos terceiros.
-        </li>
-      </ul>
-    </section>
-
-    <section class="card">
-      <h2>7. Armazenamento, segurança e compartilhamento de dados</h2>
-      <p>
-        Os dados do aplicativo são processados e armazenados na infraestrutura do <strong>Google Firebase</strong>
-        (Authentication, Cloud Firestore, Cloud Messaging e Analytics), protegidos por comunicação criptografada (HTTPS/TLS)
-        e regras de controle de acesso.
-      </p>
-      <p>
-        <strong>Não vendemos, alugamos nem comercializamos dados pessoais dos usuários com terceiros.</strong> O
-        compartilhamento ocorre apenas com os provedores de infraestrutura estritamente necessários ao funcionamento do
-        aplicativo ou mediante obrigação legal.
-      </p>
-    </section>
-
-    <section class="card">
-      <h2>8. Privacidade de crianças e adolescentes</h2>
-      <p>
-        O Conquista ON é um aplicativo informativo de interesse geral e não é direcionado especificamente a menores de
-        13 anos, tampouco coleta intencionalmente dados pessoais de crianças sem consentimento dos responsáveis legais.
-        Caso identifique qualquer envio indevido de dados por menor, entre em contato conosco para remoção imediata.
-      </p>
-    </section>
-
-    <section class="card">
-      <h2>9. Seus direitos e exclusão de conta e dados (LGPD)</h2>
-      <p>
-        Nos termos da LGPD, você tem o direito de solicitar confirmação de tratamento, acesso, correção ou
-        <strong>exclusão definitiva da sua conta e dos dados associados</strong> (como favoritos salvos, reações, pautas
-        enviadas e registros de denúncia).
-      </p>
-      <div class="highlight-box">
-        <p><strong>Como solicitar exclusão ou falar sobre privacidade:</strong></p>
-        <p>
-          Entre em contato diretamente com a equipe do Conquista ON informando o e-mail da conta Google utilizada no
-          aplicativo. Sua solicitação será atendida no prazo legal aplicável.
-        </p>
-        <ul class="contact-list">
-          <li><strong>Telefone / WhatsApp:</strong> <a href="https://wa.me/5577998334733">(77) 99833-4733</a></li>
-          <li><strong>Cidade:</strong> Vitória da Conquista — Bahia, Brasil</li>
-        </ul>
+          <div class="actions">
+            <button type="submit" class="btn btn-whatsapp">
+              Enviar solicitação via WhatsApp
+            </button>
+            <a href="tel:77998334733" class="btn btn-secondary">
+              Ligar: (77) 99833-4733
+            </a>
+          </div>
+          <p class="helper">
+            Se preferir, você também pode entrar em contato manualmente pelo WhatsApp ou telefone
+            <strong>(77) 99833-4733</strong> informando o e-mail da conta Google cadastrada no Conquista ON.
+          </p>
+        </form>
       </div>
     </section>
 
     <section class="card">
-      <h2>10. Alterações nesta Política de Privacidade</h2>
+      <h2>2. Quais dados são excluídos permanentemente</h2>
       <p>
-        Esta Política pode ser atualizada periodicamente para refletir melhorias no aplicativo ou adequações legais e
-        regulatórias. A versão vigente estará sempre disponível nesta página, com indicação da data da última atualização.
+        Ao confirmar a exclusão definitiva da sua conta no <strong>Conquista ON</strong>, os seguintes dados serão
+        removidos dos nossos servidores (Firebase Authentication e Cloud Firestore):
       </p>
+      <ul>
+        <li><strong>Credenciais e perfil de autenticação:</strong> identificador único da conta (UID), nome de exibição e endereço de e-mail recebidos pelo login com Google;</li>
+        <li><strong>Matérias salvas (Favoritos):</strong> toda a lista de notícias salvas vinculadas à sua conta;</li>
+        <li><strong>Reações com emoji:</strong> registros de reações realizados em notícias associados ao seu usuário;</li>
+        <li><strong>Envie sua Pauta:</strong> sugestões de pauta enviadas enquanto conectado com sua conta;</li>
+        <li><strong>Denúncias de notícias:</strong> registros de solicitação de revisão enviados pela sua conta.</li>
+      </ul>
+      <div class="warning-box">
+        <strong>Atenção:</strong> a exclusão da conta é irreversível. Após concluída, não será possível recuperar
+        favoritos ou histórico vinculado à conta excluída. Você continuará podendo usar o Conquista ON livremente sem
+        fazer login.
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>3. Dados armazenados apenas no seu aparelho</h2>
+      <p>
+        Preferências de notificações por categoria, linhas de ônibus marcadas como favoritas e caches offline (horários
+        de ônibus e preços de combustíveis) ficam armazenados exclusivamente no armazenamento local do seu celular.
+        Para removê-los imediatamente, basta limpar os dados do aplicativo nas configurações do Android ou desinstalar o app.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>4. Dados retidos e prazos</h2>
+      <ul>
+        <li>
+          <strong>Prazo de exclusão:</strong> todos os dados pessoais vinculados à conta são removidos definitivamente em
+          até <strong>15 dias corridos</strong> após a confirmação da solicitação.
+        </li>
+        <li>
+          <strong>Métricas estatísticas anônimas:</strong> dados agregados e não identificáveis coletados pelo Google
+          Analytics for Firebase (como contagens gerais de acesso por tela) não permitem identificar o usuário e podem
+          permanecer retidos de forma anonimizada conforme a política padrão da plataforma.
+        </li>
+        <li>
+          <strong>Obrigações legais:</strong> registros estritamente necessários ao cumprimento de obrigação legal ou
+          ordem judicial, quando aplicável, serão mantidos apenas pelo prazo exigido em lei.
+        </li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>5. Suporte e Política de Privacidade</h2>
+      <p>
+        Em caso de dúvidas sobre seus dados pessoais ou sobre o andamento de uma solicitação de exclusão, fale com a
+        equipe do <strong>Conquista ON</strong>:
+      </p>
+      <ul>
+        <li><strong>Telefone / WhatsApp:</strong> <a class="link" href="https://wa.me/5577998334733">(77) 99833-4733</a></li>
+        <li><strong>Localidade:</strong> Vitória da Conquista — Bahia, Brasil</li>
+      </ul>
     </section>
   </main>
 
   <footer>
     © Conquista ON — Vitória da Conquista, BA. Todos os direitos reservados.
   </footer>
+
+  <script>
+    document.getElementById("deleteForm").addEventListener("submit", function (event) {
+      event.preventDefault();
+      var email = document.getElementById("userEmail").value.trim();
+      var deleteType = document.getElementById("deleteType").value;
+      var notes = document.getElementById("notes").value.trim();
+
+      if (!email) {
+        alert("Informe o e-mail da conta Google utilizada no aplicativo.");
+        return;
+      }
+
+      var lines = [
+        "Olá! Solicito atendimento de privacidade no aplicativo Conquista ON:",
+        "",
+        "• Tipo: " + deleteType,
+        "• E-mail da conta Google: " + email
+      ];
+
+      if (notes) {
+        lines.push("• Observações: " + notes);
+      }
+
+      var message = encodeURIComponent(lines.join("\n"));
+      window.open("https://wa.me/5577998334733?text=" + message, "_blank", "noopener");
+    });
+  </script>
 </body>
 </html>
